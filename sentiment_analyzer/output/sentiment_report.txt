@@ -1,0 +1,60 @@
+---
+SENTIMENT PORTFOLIO REPORT
+Dow Jones Industrial Average — 2025 News Sentiment Analysis
+---
+
+## 1. Sentiment Methodology
+
+Positive Score: Average number of Loughran-McDonald positive words per article (avg_pos_per_doc).
+Negative Score: Average number of Loughran-McDonald negative words per article (avg_neg_per_doc).
+Final Sentiment Score: (avg_pos_per_doc - avg_neg_per_doc) / (avg_pos_per_doc + avg_neg_per_doc + 1)
+  - Bounded in (-1, 1); +1 denominator prevents division by zero.
+  - Positive values indicate net positive sentiment; negative values indicate net negative sentiment.
+Companies with no articles are excluded from ranking.
+
+Missing-data companies (no .docx articles in the company folder) are excluded from the sentiment ranking; their score fields are assigned NaN in scores.csv and they sort last.
+
+## 2. Selected Portfolio (Top 5 by Final Sentiment Score)
+
+|   Rank | Ticker   | Company     | Sector                 |   Avg Pos/Doc |   Avg Neg/Doc |   Final Score |
+|--------|----------|-------------|------------------------|---------------|---------------|---------------|
+|      1 | V        | visa        | Financials             |      109.0000 |       34.0000 |        0.5208 |
+|      2 | CSCO     | cisco       | Information Technology |       39.0000 |       21.0000 |        0.2951 |
+|      3 | HON      | honeywell   | Industrials            |       54.0000 |       30.0000 |        0.2824 |
+|      4 | NVDA     | nvidia      | Information Technology |       95.0000 |       55.0000 |        0.2649 |
+|      5 | DIS      | walt-disney | Communication Services |       83.0000 |       53.0000 |        0.2190 |
+
+Investment: $200,000 per stock ($1,000,000 total).
+
+## 3. Portfolio Performance: Jan 2 – Mar 31, 2026
+
+| Date       |   Portfolio Value ($) |   Portfolio Return (%) |   DJI Return (%) |
+|------------|-----------------------|------------------------|------------------|
+| 2026-01-30 |           983512.6958 |                -1.6487 |           1.0543 |
+| 2026-02-27 |           955169.0690 |                -4.4831 |           1.2309 |
+| 2026-03-31 |           903438.0004 |                -9.6562 |          -4.2182 |
+
+# TODO: Describe overall portfolio performance vs DJI benchmark
+# TODO: Explain any month-specific trends
+
+## 4. Advantages & Disadvantages of Algorithmic Trading
+
+Advantages:
+  - TODO: [e.g., removes emotional bias from trading decisions]
+  - TODO:
+  - TODO:
+Disadvantages:
+  - TODO: [e.g., bag-of-words ignores context and sarcasm]
+  - TODO:
+  - TODO:
+
+## 5. How to Improve the Sentiment Analyzer
+
+  - TODO: [e.g., use TF-IDF weighting instead of raw counts]
+  - TODO: [e.g., incorporate entity-level sentiment to isolate company-specific mentions]
+  - TODO: [e.g., expand news sources beyond LexisNexis]
+  - TODO: [e.g., use a fine-tuned FinBERT model instead of bag-of-words]
+
+---
+
+Edit output/sentiment_report.txt to complete the TODO sections for your writeup.

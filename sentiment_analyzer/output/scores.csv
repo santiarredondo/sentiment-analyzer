@@ -1,0 +1,31 @@
+ticker,company_folder,sector,total_docs,total_pos,total_neg,avg_pos_per_doc,avg_neg_per_doc,final_sentiment_score
+V,visa,Financials,1,109,34,109.0,34.0,0.5208333333333334
+CSCO,cisco,Information Technology,1,39,21,39.0,21.0,0.29508196721311475
+HON,honeywell,Industrials,1,54,30,54.0,30.0,0.2823529411764706
+NVDA,nvidia,Information Technology,1,95,55,95.0,55.0,0.26490066225165565
+DIS,walt-disney,Communication Services,1,83,53,83.0,53.0,0.21897810218978103
+SHW,shwerwin-williams,Materials,1,56,52,56.0,52.0,0.03669724770642202
+GS,goldman-sachs,Financials,1,71,67,71.0,67.0,0.02877697841726619
+CVX,chevron,Energy,1,65,66,65.0,66.0,-0.007575757575757576
+IBM,ibm,Information Technology,1,38,41,38.0,41.0,-0.0375
+MSFT,microsoft,Information Technology,1,75,83,75.0,83.0,-0.050314465408805034
+MCD,mcdonalds,Consumer Discretionary,1,35,42,35.0,42.0,-0.08974358974358974
+AAPL,apple,Information Technology,1,92,116,92.0,116.0,-0.11483253588516747
+PG,procter-gamble,Consumer Staples,1,72,91,72.0,91.0,-0.11585365853658537
+WMT,walmart,Consumer Staples,1,14,19,14.0,19.0,-0.14705882352941177
+AXP,amex,Financials,1,86,120,86.0,120.0,-0.1642512077294686
+KO,coca-cola,Consumer Staples,1,45,69,45.0,69.0,-0.20869565217391303
+CAT,caterpillar,Industrials,1,80,132,80.0,132.0,-0.24413145539906103
+CRM,salesforce,Information Technology,1,59,105,59.0,105.0,-0.2787878787878788
+BA,boeing,Industrials,1,43,78,43.0,78.0,-0.28688524590163933
+NKE,nike,Consumer Discretionary,1,57,105,57.0,105.0,-0.294478527607362
+AMGN,amgen,Health Care,1,40,76,40.0,76.0,-0.3076923076923077
+JPM,jpmorgan,Financials,1,47,92,47.0,92.0,-0.32142857142857145
+AMZN,amazon,Consumer Discretionary,1,66,133,66.0,133.0,-0.335
+HD,home-depot,Consumer Discretionary,1,45,144,45.0,144.0,-0.5210526315789473
+VZ,verizon,Communication Services,1,61,209,61.0,209.0,-0.5461254612546126
+MRK,merck,Health Care,1,33,121,33.0,121.0,-0.567741935483871
+MMM,3m,Industrials,1,45,195,45.0,195.0,-0.6224066390041494
+TRV,travelers,Financials,1,12,72,12.0,72.0,-0.7058823529411765
+JNJ,johnson,Health Care,1,22,151,22.0,151.0,-0.7413793103448276
+UNH,united-health,Health Care,1,64,524,64.0,524.0,-0.7809847198641766
